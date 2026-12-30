@@ -1,18 +1,23 @@
-"""Makes the Edge Classic gradient images in public/gradients.
+"""Makes the Edge Classic gradient images. The guide is "Make a new gradient" in DESIGN.md.
 
     pip install numpy scipy pillow
-    python3 scripts/gradients.py
+    python3 gradients.py                    every gradient, as .jpg and .webp
+    python3 gradients.py ember              only ember
+    python3 gradients.py ember --try        a sheet of nine seeds to choose from
+    python3 gradients.py ember --seed 4     ember with another seed
+    python3 gradients.py --out some/folder  write somewhere else
 
 Points of colour are blended in OKLab on a warped plane, then given uneven
-light and film grain. The seed (s) fixes the result, so a rerun gives the same
-picture. Change a seed or a point to explore, and look at the image before
-you keep it.
+light and film grain. A seed always gives the same picture.
 """
 
+import argparse
 from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 from pathlib import Path
+
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 from scipy.ndimage import zoom, gaussian_filter
 
 
@@ -69,7 +74,7 @@ def plane(s, W, H, warp):
     return r, x + warp * wx, y + warp * wy
 
 
-def mesh(pts, s, W, H, warp=0.16, light=0.05, p=1.0):
+def mesh(pts, s, W, H, warp=0.16, light=0.05):
     r, x, y = plane(s, W, H, warp)
     num = 0
     den = 1e-9
@@ -120,7 +125,11 @@ def finish(r, L, grain):
 
 
 K = "#17100F"
-# point: (x, y, colour, width, height, angle, weight)
+# The recipes. Each is (mesh, points, options) or (folds, stops, options).
+#   mesh   patches of colour. A point is (x, y, colour, width, height, angle, weight).
+#          x and y run from 0 to 1, from the top left, and can sit just outside.
+#   folds  soft bands, like cloth. A stop is (position from left to right, colour).
+# Options: s = seed, warp = how far shapes bend, light = how uneven the light is.
 S = {
     "ember": (
         mesh,
@@ -194,20 +203,51 @@ S = {
 }
 
 
-def make(name, W, H, grain=0.034):
-    f, a, k = S[name]
-    k = dict(k)
-    r, L = f(a, k.pop("s"), W, H, **k)
+def make(name, W, H, seed=None, grain=0.034):
+    kind, points, options = S[name]
+    options = dict(options)
+    s = options.pop("s")
+    r, L = kind(points, s if seed is None else seed, W, H, **options)
     return finish(r, L, grain)
 
 
-def save(name):
-    out = Path(__file__).parent.parent / "public" / "gradients"
-    out.mkdir(parents=True, exist_ok=True)
-    make(name, 2560, 1440).save(out / f"{name}.jpg", quality=90, subsampling=0)
-    make(name, 1920, 1080).save(out / f"{name}.webp", quality=78, method=6)
+def report(image):
+    """How much of the picture is nearly black, and how much carries white text."""
+    c = lin(np.asarray(image.resize((192, 108))) / 255) @ [0.2126, 0.7152, 0.0722]
+    return f"nearly black {(c < 0.02).mean():.0%}, white text readable on {(1.05 / (c + 0.05) >= 4.5).mean():.0%}"
+
+
+def save(name, out, seed=None):
+    big = make(name, 2560, 1440, seed)
+    big.save(out / f"{name}.jpg", quality=90, subsampling=0)
+    make(name, 1920, 1080, seed).save(out / f"{name}.webp", quality=78, method=6)
+    return f"{name}: {report(big)}"
+
+
+def seeds(name, out):
+    sheet = Image.new("RGB", (3 * 640, 3 * 360))
+    for i in range(9):
+        image = make(name, 640, 360, i + 1)
+        ImageDraw.Draw(image).text((12, 10), f"seed {i + 1}", fill="white")
+        sheet.paste(image, (i % 3 * 640, i // 3 * 360))
+    sheet.save(out / f"{name}-seeds.png")
+    return f"{name}: look at {out / f'{name}-seeds.png'}"
 
 
 if __name__ == "__main__":
+    repo = Path(__file__).resolve().parent.parent / "public" / "gradients"
+    cli = argparse.ArgumentParser()
+    cli.add_argument("names", nargs="*", help=", ".join(S))
+    cli.add_argument("--try", dest="sheet", action="store_true")
+    cli.add_argument("--seed", type=int)
+    cli.add_argument("--out", type=Path)
+    a = cli.parse_args()
+    if unknown := set(a.names) - set(S):
+        cli.error(f"no recipe called {', '.join(unknown)}")
+    # Sheets are scratch, so they never land among the published images.
+    out = a.out or (repo if repo.exists() and not a.sheet else Path("gradients"))
+    out.mkdir(parents=True, exist_ok=True)
+    job = partial(seeds, out=out) if a.sheet else partial(save, out=out, seed=a.seed)
     with ProcessPoolExecutor(3) as pool:
-        list(pool.map(save, S))
+        for line in pool.map(job, a.names or S):
+            print(line)

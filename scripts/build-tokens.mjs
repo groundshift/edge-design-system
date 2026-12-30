@@ -89,6 +89,7 @@ const files = {
   [`${skill}/edge.tokens.json`]: read("tokens/edge.tokens.json"),
   [`${skill}/edge.css`]: css,
   [`${skill}/edge-classic.css`]: read("styles/edge-classic.css"),
+  "skill/edge-design-system/scripts/gradients.py": read("scripts/gradients.py"),
 };
 // The web-size gradient images, so the skill works on its own.
 for (const f of readdirSync(join(root, "public/gradients")))

@@ -46,6 +46,7 @@ In the Claude app: zip the `skill/edge-design-system` folder and add it to [your
 | `tailwind.config.js` | Tailwind v3 config, the same as the app's |
 | `styles/edge-classic.css` | Dark surface, headline fill and serif helpers for Classic |
 | `public/gradients` | Classic gradient images: `.webp` for web, `.jpg` for slides |
+| `scripts/gradients.py` | Makes the gradient images |
 
 ## Change something
 
@@ -54,7 +55,7 @@ In the Claude app: zip the `skill/edge-design-system` folder and add it to [your
 3. Run `npm run dev` and look at the page.
 4. Commit. The page redeploys when `main` changes.
 
-To change a gradient, edit and run `scripts/gradients.py`, then look at the images before you commit them.
+To make or change a gradient, follow "Make a new gradient" in [DESIGN.md](DESIGN.md#make-a-new-gradient).
 
 Changes start here, then go to the app, the website and the decks. The components in `src/components` were copied from the Groundshift app on 30 December 2026, and the app keeps its own copy.
 

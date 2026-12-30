@@ -4,6 +4,7 @@ import MARK from "../../../assets/logos/groundshift-mark-light.svg?url";
 import LOGO from "../../../assets/logos/groundshift-logo-light.svg?url";
 import { CopyButton } from "@/components/CopyButton";
 import { Group, Section } from "@/pages/mono/components/Section";
+import { REPO_URL } from "@/site/links";
 import { gradient as gradientImage, slideImage } from "@/site/gradient";
 import { tw } from "@/utils/tw";
 
@@ -408,6 +409,16 @@ export const ClassicPage = () => (
             <li>
               Use the images. A plain CSS or slide-tool gradient looks flat
               beside them.
+            </li>
+            <li>
+              Need a new one? Follow{" "}
+              <a
+                href={`${REPO_URL}/blob/main/DESIGN.md#make-a-new-gradient`}
+                className="underline underline-offset-2 hover:text-neutral-900"
+              >
+                Make a new gradient
+              </a>
+              . It comes with the script that made these.
             </li>
           </ul>
         </Section>

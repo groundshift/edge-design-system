@@ -120,6 +120,43 @@ Warmer and slower than Mono, with one idea at a time. Dark by default.
 
 The files are also at `https://groundshift.github.io/edge-design-system/gradients/<name>.webp` (or `.jpg`). If a page cannot load files from other sites, put the image inside it as a data URI. `headline` is the exception: it is a CSS gradient, for text.
 
+### Make a new gradient
+
+First crop, mirror or enlarge one of the five. If it still doesn't fit, try another seed. Write a new recipe only when no existing mood is right.
+
+The generator is `scripts/gradients.py`, in the repo and in the Claude skill:
+
+```bash
+pip install numpy scipy pillow
+python3 scripts/gradients.py ember --try     # nine seeds of ember on one sheet
+python3 scripts/gradients.py ember --seed 4 --out my-gradients
+```
+
+To write a recipe, copy the closest one in `S` at the bottom of the script, give it a new name and change the points. Then run it with `--try`, look at the sheet, and choose a seed.
+
+**What makes it look like Edge**
+
+- **Start from the dark.** Give canvas `#17100F`, or a near-black of the same mood, the most weight. A third to a half of the picture stays nearly black, on the side where the text goes. Aurora is the one light exception.
+- **Use five to seven points.** Two or three are dark, two or three are the colour, and one is a small highlight. Aurora needs more, because its bands repeat.
+- **Change hue on the way to dark.** Orange goes through rust to plum or olive, never straight to black or grey. This is what makes it look like light.
+- **Keep colours muted.** Use rust, clay and plum over large areas. Let pure ember `#FC6A2C` or a paler orange appear only as the small highlight.
+- **Tie it to the brand.** Put a warm orange, rust or clay somewhere in it. Tide is the one that has none.
+- **Push colour to the edge.** Put the brightest points at or just outside an edge or corner, never in the middle.
+- **Leave the grain and warp as they are.** Most recipes use warp 0.16, and calmer ones 0.09.
+
+**What to avoid**
+
+- A shape you can name, such as a circle, a spotlight or an even stripe. If you see one, change the seed or the point sizes.
+- Neon, rainbow, or purple to blue with nothing warm in it.
+- Two bright areas that compete.
+- Copying a stock image or another brand's gradient. Take the mood, and write your own points.
+
+**Before you keep it**
+
+- The script prints how much is nearly black and how much carries white text. Aim for at least 35% and 85%, except for a light one.
+- Put a real headline on it, and look at it full size and as a thumbnail.
+- Use it once, or add it to the set for everyone. To add it, commit the recipe and both images, then add the name to `tokens/edge.tokens.json`, the table above and the list in `src/pages/classic/index.tsx`.
+
 ### Type
 
 | Role | Font | Slide | Web |
