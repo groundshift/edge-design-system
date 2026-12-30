@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Theme and language before first paint: mirrors src/theme/themePreference.ts
+         and src/i18n/languagePreference.ts; change them together. -->
+    <script>
+      (function () {
+        try {
+          var p = localStorage.getItem("gs-theme");
+          var dark =
+            p === "dark" ||
+            (p !== "light" &&
+              matchMedia("(prefers-color-scheme: dark)").matches);
+          document.documentElement.classList.toggle("dark", dark);
+          document.documentElement.style.colorScheme = dark ? "dark" : "light";
+          var l = localStorage.getItem("gs-language");
+          if (l === "th" || l === "ms" || l === "zh-CN")
+            document.documentElement.lang = l;
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Edge, the Groundshift design system: Edge Mono for the app, Edge Classic for decks, website and social."
+    />
+    <title>Edge design system</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

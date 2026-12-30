@@ -1,0 +1,108 @@
+{
+  "a11y": {
+    "loading": "加载中",
+    "close": "关闭"
+  },
+  "actions": {
+    "cancel": "取消",
+    "save": "保存",
+    "retry": "重试",
+    "back": "返回",
+    "edit": "编辑",
+    "delete": "删除",
+    "viewDetails": "查看详情",
+    "saveChanges": "保存更改",
+    "clear": "清除",
+    "clearFilters": "清除筛选",
+    "open": "打开",
+    "duplicate": "创建副本",
+    "duplicating": "正在创建副本…",
+    "copyLink": "复制链接",
+    "deleteEllipsis": "删除…",
+    "close": "关闭",
+    "moreActions": "更多操作"
+  },
+  "errors": {
+    "tryAgain": "请稍后再试。",
+    "ourSide": "我们这边出了点问题，请稍后再试。",
+    "noPermission": "您的角色无权执行此操作。如有需要，请联系组织管理员。"
+  },
+  "components": {
+    "confirm": {
+      "typeToConfirm": "输入 {{text}} 以确认"
+    },
+    "copy": {
+      "copy": "复制",
+      "copied": "已复制"
+    },
+    "password": {
+      "show": "显示",
+      "hide": "隐藏",
+      "showLabel": "显示密码",
+      "hideLabel": "隐藏密码"
+    },
+    "search": "搜索...",
+    "noResults": "无结果",
+    "table": {
+      "noData": "暂无数据",
+      "rowActions": "行操作"
+    },
+    "chart": {
+      "latest": "最新",
+      "min": "最小",
+      "max": "最大",
+      "shareOfTimeTrue": "为真的时间占比",
+      "noReadings": "此范围内没有读数。",
+      "noData": "此范围内没有数据。",
+      "other": "其他",
+      "otherCount": "其他（{{count}}）",
+      "loadFailed": "无法加载此图表"
+    },
+    "range": {
+      "label": "日期范围",
+      "start": "开始",
+      "end": "结束",
+      "custom": "自定义"
+    },
+    "delta": {
+      "same": "基本持平",
+      "increase": "上升",
+      "decrease": "下降"
+    },
+    "dialog": {
+      "title": "对话框"
+    },
+    "panel": {
+      "title": "详情"
+    },
+    "pagination": {
+      "shown_one": "已显示 {{count}} 项",
+      "shown_other": "已显示 {{count}} 项",
+      "loadMore": "加载更多",
+      "endOfList": "已到列表末尾"
+    }
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "system": "跟随系统",
+    "lightDescription": "浅色背景，深色文字。",
+    "darkDescription": "深色背景，浅色文字。",
+    "systemDescription": "跟随设备设置。",
+    "saveFailed": "无法保存主题"
+  },
+  "sitePicker": {
+    "add": "添加站点",
+    "search": "搜索站点",
+    "remove": "移除 {{name}}",
+    "noSites": "还没有站点。"
+  },
+  "language": {
+    "name": {
+      "en": "英语",
+      "th": "泰语",
+      "ms": "马来语",
+      "zhCN": "简体中文"
+    }
+  }
+}

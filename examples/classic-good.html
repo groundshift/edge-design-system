@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- GOOD, Edge Classic slide: one gradient, Host Grotesk headline, short serif item headings with one italic word, quiet text. -->
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Edge Classic: good</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="../tokens/edge.css">
+<link rel="stylesheet" href="../styles/edge-classic.css">
+<style>
+  body { margin: 0; }
+  .slide { box-sizing: border-box; width: 1280px; height: 720px; padding: 52px; display: flex; flex-direction: column; gap: 110px; background: var(--edge-gradient-ember); }
+  h1 { font: 400 48px/1.15 var(--edge-font-display); margin: 0; max-width: 760px; }
+  .items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .n { display: inline-flex; width: 24px; height: 24px; align-items: center; justify-content: center; border: 1px solid; font: 13px var(--edge-font-mono); }
+  h2 { font-size: 43px; margin: 12px 0; }
+  .items p { font-size: 18px; line-height: 1.5; margin: 0; color: var(--edge-ink-soft); }
+</style>
+<div class="slide edge-classic edge-grain">
+  <h1>Every month, factories bleed cash and risk losing deals.</h1>
+  <div class="items">
+    <div><span class="n">1</span><h2 class="edge-serif">Costs leak <em>unseen</em></h2><p>Bills hide what changed.</p></div>
+    <div><span class="n">2</span><h2 class="edge-serif">Guesswork <em>drains</em> teams</h2><p>Checking by hand takes days.</p></div>
+    <div><span class="n">3</span><h2 class="edge-serif">AI <em>misses</em> context</h2><p>It doesn’t know your factory.</p></div>
+  </div>
+</div>
+</html>

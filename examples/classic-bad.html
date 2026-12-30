@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- BAD, Edge Classic slide. What is wrong: a serif main headline in bold, item headings
+     no bigger than the text, too many words, three gradients, rounded cards, white text on solid ember. -->
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Edge Classic: bad</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="../tokens/edge.css">
+<style>
+  body { margin: 0; }
+  .slide { box-sizing: border-box; width: 1280px; height: 720px; padding: 52px; background: var(--edge-gradient-aurora); color: #fff; font: 18px/1.5 Inter, sans-serif; }
+  h1 { font: 700 48px "Instrument Serif", serif; }
+  .items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .items div { padding: 24px; border-radius: 24px; background: var(--edge-gradient-moss); }
+  .items div:last-child { background: var(--edge-ember-500); }
+  h2 { font: 400 20px "Instrument Serif", serif; }
+</style>
+<div class="slide">
+  <h1>Every month, factories bleed cash and risk losing deals.</h1>
+  <div class="items">
+    <div><h2>OPEX is leaking every month</h2>Leaks drain cash flow, inflate the cost of every unit and weaken the business against its competitors, often without anyone in the factory noticing until the year has closed.</div>
+    <div><h2>Figuring it out drains teams</h2>Stopping the leak needs manual analysis, which buries teams in scattered requests and spreadsheets and rarely ends in an action plan that anyone can follow.</div>
+    <div><h2>Generic AI helps, but lacks context</h2>Consumer AI models can cut manual work, but they miss the real parameters and the operating limits that run a factory from day to day.</div>
+  </div>
+</div>
+</html>

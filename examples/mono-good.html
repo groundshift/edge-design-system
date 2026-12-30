@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- GOOD, Edge Mono: closed palette, square corners, hairline borders, colour only as status, Plex Mono numbers. -->
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Edge Mono: good</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="../tokens/edge.css">
+<style>
+  body { margin: 0; padding: 32px; background: rgb(var(--gs-neutral-50)); color: rgb(var(--gs-neutral-900)); font: 15px/1.5 Inter, sans-serif; }
+  h1 { font: 400 30px/1.2 "Host Grotesk", sans-serif; margin: 0 0 24px; }
+  section { max-width: 640px; border: 1px solid rgb(var(--gs-neutral-200)); background: rgb(var(--gs-white)); }
+  h2 { margin: 0; padding: 0 16px; font: 600 12px/40px Inter, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: rgb(var(--gs-neutral-500)); border-bottom: 1px solid rgb(var(--gs-neutral-200)); }
+  .row { display: flex; gap: 16px; align-items: center; height: 44px; padding: 0 16px; font-size: 14px; border-bottom: 1px solid rgb(var(--gs-neutral-200)); }
+  .row:last-child { border: 0; }
+  .row span:first-child { flex: 1; }
+  .num { font: 13px "IBM Plex Mono", monospace; font-variant-numeric: tabular-nums; }
+  .badge { height: 22px; padding: 0 8px; font: 500 12px/22px Inter, sans-serif; border: 1px solid; }
+  .ok { color: rgb(var(--gs-success-700)); background: rgb(var(--gs-success-50)); border-color: rgb(var(--gs-success-200)); }
+  .wait { color: rgb(var(--gs-warning-700)); background: rgb(var(--gs-warning-50)); border-color: rgb(var(--gs-warning-200)); }
+</style>
+<h1>Savings by site</h1>
+<section>
+  <h2>This month</h2>
+  <div class="row"><span>Rayong Plant</span><span class="num">฿184,200.00</span><span class="badge ok">Deployed</span></div>
+  <div class="row"><span>Chonburi Warehouse</span><span class="num">฿92,410.50</span><span class="badge wait">Needs input</span></div>
+</section>
+</html>

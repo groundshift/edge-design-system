@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+@import "../tokens/edge.css";
+@import "../styles/edge-classic.css";
+@tailwind base;
+
+@layer base {
+  /* Type roles (tailwind.config.js fontFamily reads these). English and
+     Malay use this set; <html lang> swaps the whole set for Thai and Chinese,
+     whose stylesheets load only while active (src/i18n/languagePreference.ts). */
+  :root {
+    --font-sans: "Inter", sans-serif;
+    --font-display: "Host Grotesk", sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+    --font-quote: "Source Serif 4", serif;
+  }
+  html:lang(th) {
+    --font-sans: "IBM Plex Sans Thai", sans-serif;
+    --font-display: "IBM Plex Sans Thai", sans-serif;
+    --font-mono: "IBM Plex Sans Thai", sans-serif;
+    --font-quote: "IBM Plex Sans Thai", sans-serif;
+  }
+  html:lang(zh-CN) {
+    --font-sans: "Noto Sans SC", sans-serif;
+    --font-display: "Noto Sans SC", sans-serif;
+    --font-mono: "Noto Sans SC", sans-serif;
+    --font-quote: "Noto Sans SC", sans-serif;
+  }
+
+  /* Colours: generated from tokens/edge.tokens.json into tokens/edge.css
+     (npm run tokens). Never edit colour values here. */
+  :root,
+  .light {
+    color-scheme: light;
+    --gs-shadow: 1; /* shadow strength (tailwind.config.js boxShadow) */
+  }
+  .dark {
+    color-scheme: dark;
+    --gs-shadow: 3;
+  }
+
+  html {
+    background-color: rgb(var(--gs-white));
+  }
+
+  /* Native fields: the browser paints them its own Field colour, white in
+     light (the same as --gs-white) but grey under color-scheme: dark. Pin
+     them to the surface token; a bg-* class still wins (utilities come
+     later). */
+  input,
+  textarea,
+  select {
+    background-color: rgb(var(--gs-white));
+  }
+}
+@tailwind components;
+@tailwind utilities;
+
+html {
+  font-family: var(--font-sans);
+}
+
+/* Thai and Chinese have no capitals and break apart with wide letter
+   spacing, so the mono eyebrows and table headers drop it there. */
+html:lang(th) :is(.tracking-wide, .tracking-wider),
+html:lang(zh-CN) :is(.tracking-wide, .tracking-wider) {
+  letter-spacing: normal;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Hide the spin buttons in WebKit-based browsers (Chrome, Safari, Edge) */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0; /* Remove any default margin */
+}
+
+/* Hide spin buttons in Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.recharts-surface:focus {
+  outline: none;
+}
+
+input:disabled,
+textarea:disabled,
+select:disabled {
+  opacity: 1; /* Prevent Safari dimming */
+  -webkit-text-fill-color: inherit; /* Fix Safari text color */
+  /* color: inherit; */
+}
+
+/* Remove Safari internal styling */
+input:disabled {
+  background-color: transparent;
+}
+
+/* Optional: prevent weird inset shadow in Safari */
+input,
+textarea,
+select {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  padding: 0;
+}
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+}
+
+/* Chrome paints autofilled fields its own pale colour; keep them on the
+   theme's surface and ink like every other field. */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: rgb(var(--gs-neutral-900));
+  -webkit-box-shadow: 0 0 0 1000px rgb(var(--gs-white)) inset;
+  caret-color: rgb(var(--gs-neutral-900));
+}
+
+/* Toasts stay clickable above a modal dialog or side panel: Radix sets
+   pointer-events: none on <body> while one is open, and sonner's portal
+   would inherit it (its own CSS only turns hidden toasts off). Dialogs
+   ignore presses on toasts as "outside" clicks (isToastEvent). */
+[data-sonner-toast][data-visible="true"] {
+  pointer-events: auto;
+}
+
+/* Edge Mono: zero radius everywhere, including third-party DOM (MUI,
+   react-day-picker, React Flow, sonner) and arbitrary values like
+   rounded-[6px]. The one exception is Avatar ([data-round]); the MUI
+   spinner is an SVG ring and stays round on its own. */
+*,
+*::before,
+*::after {
+  border-radius: 0 !important;
+}
+
+[data-round] {
+  border-radius: 9999px !important;
+}
+
+/* A run marked with another language (the language pickers' "ไทย",
+   "简体中文", "English") uses that language's font whatever the UI
+   language is; loadLanguageNameFonts() loads the Thai and Chinese ones. */
+:not(html, .edge-serif, .edge-serif *)[lang="th"] {
+  font-family: "IBM Plex Sans Thai", var(--font-sans);
+}
+:not(html)[lang="zh-CN"] {
+  font-family: "Noto Sans SC", var(--font-sans);
+}
+:not(html, .edge-serif, .edge-serif *):is([lang="en"], [lang="ms"]) {
+  font-family: "Inter", sans-serif;
+}

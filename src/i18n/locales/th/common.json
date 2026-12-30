@@ -1,0 +1,108 @@
+{
+  "a11y": {
+    "loading": "กำลังโหลด",
+    "close": "ปิด"
+  },
+  "actions": {
+    "cancel": "ยกเลิก",
+    "save": "บันทึก",
+    "retry": "ลองใหม่",
+    "back": "ย้อนกลับ",
+    "edit": "แก้ไข",
+    "delete": "ลบ",
+    "viewDetails": "ดูรายละเอียด",
+    "saveChanges": "บันทึกการเปลี่ยนแปลง",
+    "clear": "ล้าง",
+    "clearFilters": "ล้างตัวกรอง",
+    "open": "เปิด",
+    "duplicate": "ทำสำเนา",
+    "duplicating": "กำลังทำสำเนา…",
+    "copyLink": "คัดลอกลิงก์",
+    "deleteEllipsis": "ลบ…",
+    "close": "ปิด",
+    "moreActions": "การดำเนินการเพิ่มเติม"
+  },
+  "errors": {
+    "tryAgain": "โปรดลองอีกครั้งในอีกสักครู่",
+    "ourSide": "เกิดข้อผิดพลาดที่ฝั่งเรา โปรดลองอีกครั้งในอีกสักครู่",
+    "noPermission": "บทบาทของคุณทำสิ่งนี้ไม่ได้ หากต้องการ โปรดติดต่อผู้ดูแลองค์กร"
+  },
+  "components": {
+    "confirm": {
+      "typeToConfirm": "พิมพ์ {{text}} เพื่อยืนยัน"
+    },
+    "copy": {
+      "copy": "คัดลอก",
+      "copied": "คัดลอกแล้ว"
+    },
+    "password": {
+      "show": "แสดง",
+      "hide": "ซ่อน",
+      "showLabel": "แสดงรหัสผ่าน",
+      "hideLabel": "ซ่อนรหัสผ่าน"
+    },
+    "search": "ค้นหา...",
+    "noResults": "ไม่พบผลลัพธ์",
+    "table": {
+      "noData": "ไม่มีข้อมูล",
+      "rowActions": "การทำงานของแถว"
+    },
+    "chart": {
+      "latest": "ล่าสุด",
+      "min": "ต่ำสุด",
+      "max": "สูงสุด",
+      "shareOfTimeTrue": "สัดส่วนเวลาที่เป็นจริง",
+      "noReadings": "ไม่มีค่าที่อ่านได้ในช่วงนี้",
+      "noData": "ไม่มีข้อมูลในช่วงนี้",
+      "other": "อื่นๆ",
+      "otherCount": "อื่นๆ ({{count}})",
+      "loadFailed": "โหลดแผนภูมินี้ไม่สำเร็จ"
+    },
+    "range": {
+      "label": "ช่วงวันที่",
+      "start": "เริ่ม",
+      "end": "สิ้นสุด",
+      "custom": "กำหนดเอง"
+    },
+    "delta": {
+      "same": "ใกล้เคียงเดิม",
+      "increase": "เพิ่มขึ้น",
+      "decrease": "ลดลง"
+    },
+    "dialog": {
+      "title": "กล่องโต้ตอบ"
+    },
+    "panel": {
+      "title": "รายละเอียด"
+    },
+    "pagination": {
+      "shown_one": "แสดง {{count}} รายการ",
+      "shown_other": "แสดง {{count}} รายการ",
+      "loadMore": "โหลดเพิ่ม",
+      "endOfList": "สิ้นสุดรายการ"
+    }
+  },
+  "theme": {
+    "light": "สว่าง",
+    "dark": "มืด",
+    "system": "ตามระบบ",
+    "lightDescription": "พื้นสว่าง ตัวอักษรเข้ม",
+    "darkDescription": "พื้นมืด ตัวอักษรสว่าง",
+    "systemDescription": "ตามการตั้งค่าของอุปกรณ์",
+    "saveFailed": "บันทึกธีมไม่สำเร็จ"
+  },
+  "sitePicker": {
+    "add": "เพิ่มไซต์",
+    "search": "ค้นหาไซต์",
+    "remove": "นำ {{name}} ออก",
+    "noSites": "ยังไม่มีไซต์"
+  },
+  "language": {
+    "name": {
+      "en": "อังกฤษ",
+      "th": "ไทย",
+      "ms": "มาเลย์",
+      "zhCN": "จีน (ตัวย่อ)"
+    }
+  }
+}

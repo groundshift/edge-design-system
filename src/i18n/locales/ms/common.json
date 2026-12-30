@@ -1,0 +1,108 @@
+{
+  "a11y": {
+    "loading": "Memuatkan",
+    "close": "Tutup"
+  },
+  "actions": {
+    "cancel": "Batal",
+    "save": "Simpan",
+    "retry": "Cuba semula",
+    "back": "Kembali",
+    "edit": "Edit",
+    "delete": "Padam",
+    "viewDetails": "Lihat butiran",
+    "saveChanges": "Simpan perubahan",
+    "clear": "Kosongkan",
+    "clearFilters": "Kosongkan penapis",
+    "open": "Buka",
+    "duplicate": "Pendua",
+    "duplicating": "Sedang mendua…",
+    "copyLink": "Salin pautan",
+    "deleteEllipsis": "Padam…",
+    "close": "Tutup",
+    "moreActions": "Tindakan lain"
+  },
+  "errors": {
+    "tryAgain": "Sila cuba lagi sebentar.",
+    "ourSide": "Berlaku ralat di pihak kami. Cuba lagi sebentar lagi.",
+    "noPermission": "Peranan anda tidak membenarkan ini. Hubungi Pentadbir Organisasi jika anda memerlukannya."
+  },
+  "components": {
+    "confirm": {
+      "typeToConfirm": "Taip {{text}} untuk mengesahkan"
+    },
+    "copy": {
+      "copy": "Salin",
+      "copied": "Disalin"
+    },
+    "password": {
+      "show": "Tunjuk",
+      "hide": "Sorok",
+      "showLabel": "Tunjukkan kata laluan",
+      "hideLabel": "Sorokkan kata laluan"
+    },
+    "search": "Cari...",
+    "noResults": "Tiada hasil",
+    "table": {
+      "noData": "Tiada data",
+      "rowActions": "Tindakan baris"
+    },
+    "chart": {
+      "latest": "Terkini",
+      "min": "Min",
+      "max": "Maks",
+      "shareOfTimeTrue": "bahagian masa benar",
+      "noReadings": "Tiada bacaan dalam julat ini.",
+      "noData": "Tiada data dalam julat ini.",
+      "other": "Lain-lain",
+      "otherCount": "Lain-lain ({{count}})",
+      "loadFailed": "Tidak dapat memuatkan carta ini"
+    },
+    "range": {
+      "label": "Julat tarikh",
+      "start": "Mula",
+      "end": "Tamat",
+      "custom": "Tersuai"
+    },
+    "delta": {
+      "same": "lebih kurang sama",
+      "increase": "peningkatan",
+      "decrease": "penurunan"
+    },
+    "dialog": {
+      "title": "Dialog"
+    },
+    "panel": {
+      "title": "Butiran"
+    },
+    "pagination": {
+      "shown_one": "{{count}} dipaparkan",
+      "shown_other": "{{count}} dipaparkan",
+      "loadMore": "Muat lagi",
+      "endOfList": "Hujung senarai"
+    }
+  },
+  "theme": {
+    "light": "Cerah",
+    "dark": "Gelap",
+    "system": "Sistem",
+    "lightDescription": "Permukaan cerah, teks gelap.",
+    "darkDescription": "Permukaan gelap, teks cerah.",
+    "systemDescription": "Mengikut tetapan peranti anda.",
+    "saveFailed": "Tema anda tidak dapat disimpan"
+  },
+  "sitePicker": {
+    "add": "Tambah tapak",
+    "search": "Cari tapak",
+    "remove": "Alih keluar {{name}}",
+    "noSites": "Belum ada tapak."
+  },
+  "language": {
+    "name": {
+      "en": "Inggeris",
+      "th": "Thai",
+      "ms": "Melayu",
+      "zhCN": "Cina (Ringkas)"
+    }
+  }
+}

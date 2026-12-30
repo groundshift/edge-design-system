@@ -1,0 +1,108 @@
+{
+  "a11y": {
+    "loading": "Loading",
+    "close": "Close"
+  },
+  "actions": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "retry": "Retry",
+    "back": "Back",
+    "edit": "Edit",
+    "delete": "Delete",
+    "viewDetails": "View details",
+    "saveChanges": "Save changes",
+    "clear": "Clear",
+    "clearFilters": "Clear filters",
+    "open": "Open",
+    "duplicate": "Duplicate",
+    "duplicating": "Duplicating…",
+    "copyLink": "Copy link",
+    "deleteEllipsis": "Delete…",
+    "close": "Close",
+    "moreActions": "More actions"
+  },
+  "errors": {
+    "tryAgain": "Please try again in a moment.",
+    "ourSide": "Something went wrong on our side. Try again in a moment.",
+    "noPermission": "Your role doesn't allow this. Ask an Organization Admin if you need it."
+  },
+  "components": {
+    "confirm": {
+      "typeToConfirm": "Type {{text}} to confirm"
+    },
+    "copy": {
+      "copy": "Copy",
+      "copied": "Copied"
+    },
+    "password": {
+      "show": "Show",
+      "hide": "Hide",
+      "showLabel": "Show password",
+      "hideLabel": "Hide password"
+    },
+    "search": "Search...",
+    "noResults": "No results",
+    "table": {
+      "noData": "No data",
+      "rowActions": "Row actions"
+    },
+    "chart": {
+      "latest": "Latest",
+      "min": "Min",
+      "max": "Max",
+      "shareOfTimeTrue": "share of time true",
+      "noReadings": "No readings in this range.",
+      "noData": "No data in this range.",
+      "other": "Other",
+      "otherCount": "Other ({{count}})",
+      "loadFailed": "Couldn't load this chart"
+    },
+    "range": {
+      "label": "Date range",
+      "start": "Start",
+      "end": "End",
+      "custom": "Custom"
+    },
+    "delta": {
+      "same": "about the same",
+      "increase": "increase",
+      "decrease": "decrease"
+    },
+    "dialog": {
+      "title": "Dialog"
+    },
+    "panel": {
+      "title": "Details"
+    },
+    "pagination": {
+      "shown_one": "{{count}} shown",
+      "shown_other": "{{count}} shown",
+      "loadMore": "Load more",
+      "endOfList": "End of list"
+    }
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "lightDescription": "Light surfaces, dark text.",
+    "darkDescription": "Dark surfaces, light text.",
+    "systemDescription": "Follows your device.",
+    "saveFailed": "Couldn't save your theme"
+  },
+  "sitePicker": {
+    "add": "Add a site",
+    "search": "Search sites",
+    "remove": "Remove {{name}}",
+    "noSites": "There are no sites yet."
+  },
+  "language": {
+    "name": {
+      "en": "English",
+      "th": "Thai",
+      "ms": "Malay",
+      "zhCN": "Chinese (Simplified)"
+    }
+  }
+}

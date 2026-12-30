@@ -1,0 +1,46 @@
+/* Edge Classic helpers. Load tokens/edge.css first. */
+
+/* A dark Classic surface: canvas, ink and body type. */
+.edge-classic {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--edge-canvas);
+  color: var(--edge-ink);
+  font-family: var(--edge-font-body);
+}
+
+/* Fine film grain over a gradient, so it never bands. Sits under the text. */
+.edge-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.22;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Ember fill for one name or number per page. */
+.edge-headline-fill {
+  background: var(--edge-gradient-headline);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Instrument Serif: 400 only, never bold. */
+.edge-serif {
+  font-family: var(--edge-font-serif);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+/* Thai: taller lines for vowels and tone marks, and no slanted letters. */
+.edge-serif:lang(th) {
+  line-height: 1.5;
+}
+.edge-serif:lang(th) em:not(:lang(en)) {
+  font-style: normal;
+}

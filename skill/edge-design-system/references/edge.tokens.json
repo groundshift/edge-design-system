@@ -1,0 +1,558 @@
+{
+  "$description": "Edge: one brand, two modes. Edit this file, then run `npm run tokens`. Everything else in tokens/ is generated.",
+  "mono": {
+    "$description": "Edge Mono, for working: the app. Light value first, dark in $extensions.",
+    "color": {
+      "$type": "color",
+      "white": {
+        "$value": "#FFFFFF",
+        "$extensions": {
+          "edge.dark": "#1C1917"
+        },
+        "$description": "Main surface; flips in dark"
+      },
+      "neutral": {
+        "$description": "Warm stone greys: about 90% of any Edge Mono screen",
+        "50": {
+          "$value": "#FAFAF9",
+          "$extensions": {
+            "edge.dark": "#231F1D"
+          }
+        },
+        "100": {
+          "$value": "#F5F5F4",
+          "$extensions": {
+            "edge.dark": "#292524"
+          }
+        },
+        "200": {
+          "$value": "#E7E5E4",
+          "$extensions": {
+            "edge.dark": "#35302D"
+          }
+        },
+        "300": {
+          "$value": "#D6D3D1",
+          "$extensions": {
+            "edge.dark": "#44403C"
+          }
+        },
+        "400": {
+          "$value": "#A8A29E",
+          "$extensions": {
+            "edge.dark": "#78716C"
+          }
+        },
+        "500": {
+          "$value": "#78716C",
+          "$extensions": {
+            "edge.dark": "#A8A29E"
+          }
+        },
+        "600": {
+          "$value": "#57534E",
+          "$extensions": {
+            "edge.dark": "#D6D3D1"
+          }
+        },
+        "700": {
+          "$value": "#44403C",
+          "$extensions": {
+            "edge.dark": "#E7E5E4"
+          }
+        },
+        "800": {
+          "$value": "#292524",
+          "$extensions": {
+            "edge.dark": "#F5F5F4"
+          }
+        },
+        "900": {
+          "$value": "#1C1917",
+          "$extensions": {
+            "edge.dark": "#FAFAF9"
+          }
+        },
+        "950": {
+          "$value": "#0C0A09",
+          "$extensions": {
+            "edge.dark": "#FFFFFF"
+          }
+        }
+      },
+      "success": {
+        "$description": "Status meaning only",
+        "50": {
+          "$value": "#E4F8EB",
+          "$extensions": {
+            "edge.dark": "#0E2617"
+          }
+        },
+        "100": {
+          "$value": "#D0FBDF",
+          "$extensions": {
+            "edge.dark": "#10301D"
+          }
+        },
+        "200": {
+          "$value": "#A0F5C8",
+          "$extensions": {
+            "edge.dark": "#165434"
+          }
+        },
+        "300": {
+          "$value": "#78EDA3",
+          "$extensions": {
+            "edge.dark": "#157F3C"
+          }
+        },
+        "400": {
+          "$value": "#3DD377",
+          "$extensions": {
+            "edge.dark": "#16A249"
+          }
+        },
+        "500": {
+          "$value": "#1FD757",
+          "$extensions": {
+            "edge.dark": "#1FD757"
+          }
+        },
+        "600": {
+          "$value": "#16A249",
+          "$extensions": {
+            "edge.dark": "#3DD377"
+          }
+        },
+        "700": {
+          "$value": "#157F3C",
+          "$extensions": {
+            "edge.dark": "#78EDA3"
+          }
+        },
+        "800": {
+          "$value": "#165434",
+          "$extensions": {
+            "edge.dark": "#A0F5C8"
+          }
+        },
+        "900": {
+          "$value": "#14522D",
+          "$extensions": {
+            "edge.dark": "#D0FBDF"
+          }
+        },
+        "950": {
+          "$value": "#052E16",
+          "$extensions": {
+            "edge.dark": "#E4F8EB"
+          }
+        }
+      },
+      "warning": {
+        "$description": "Status meaning only",
+        "50": {
+          "$value": "#FEF9EC",
+          "$extensions": {
+            "edge.dark": "#2A1A08"
+          }
+        },
+        "100": {
+          "$value": "#FDEDCB",
+          "$extensions": {
+            "edge.dark": "#3A220C"
+          }
+        },
+        "200": {
+          "$value": "#FAD08E",
+          "$extensions": {
+            "edge.dark": "#732C12"
+          }
+        },
+        "300": {
+          "$value": "#F7C155",
+          "$extensions": {
+            "edge.dark": "#AF440E"
+          }
+        },
+        "400": {
+          "$value": "#F5A524",
+          "$extensions": {
+            "edge.dark": "#D4530C"
+          }
+        },
+        "500": {
+          "$value": "#EE8711",
+          "$extensions": {
+            "edge.dark": "#EE8711"
+          }
+        },
+        "600": {
+          "$value": "#D4530C",
+          "$extensions": {
+            "edge.dark": "#F5A524"
+          }
+        },
+        "700": {
+          "$value": "#AF440E",
+          "$extensions": {
+            "edge.dark": "#F7C155"
+          }
+        },
+        "800": {
+          "$value": "#8D3411",
+          "$extensions": {
+            "edge.dark": "#FAD08E"
+          }
+        },
+        "900": {
+          "$value": "#732C12",
+          "$extensions": {
+            "edge.dark": "#FDEDCB"
+          }
+        },
+        "950": {
+          "$value": "#421405",
+          "$extensions": {
+            "edge.dark": "#FEF9EC"
+          }
+        }
+      },
+      "error": {
+        "$description": "Status meaning only",
+        "50": {
+          "$value": "#FEF2F2",
+          "$extensions": {
+            "edge.dark": "#2B1111"
+          }
+        },
+        "100": {
+          "$value": "#FEE2E2",
+          "$extensions": {
+            "edge.dark": "#3B1414"
+          }
+        },
+        "200": {
+          "$value": "#FECACA",
+          "$extensions": {
+            "edge.dark": "#7F1D1D"
+          }
+        },
+        "300": {
+          "$value": "#FCA5A5",
+          "$extensions": {
+            "edge.dark": "#B91C1C"
+          }
+        },
+        "400": {
+          "$value": "#F87171",
+          "$extensions": {
+            "edge.dark": "#DC2626"
+          }
+        },
+        "500": {
+          "$value": "#EF4444",
+          "$extensions": {
+            "edge.dark": "#EF4444"
+          }
+        },
+        "600": {
+          "$value": "#DC2626",
+          "$extensions": {
+            "edge.dark": "#F87171"
+          }
+        },
+        "700": {
+          "$value": "#B91C1C",
+          "$extensions": {
+            "edge.dark": "#FCA5A5"
+          }
+        },
+        "800": {
+          "$value": "#991B1B",
+          "$extensions": {
+            "edge.dark": "#FECACA"
+          }
+        },
+        "900": {
+          "$value": "#7F1D1D",
+          "$extensions": {
+            "edge.dark": "#FEE2E2"
+          }
+        },
+        "950": {
+          "$value": "#450A0A",
+          "$extensions": {
+            "edge.dark": "#FEF2F2"
+          }
+        }
+      },
+      "scrim": {
+        "$value": "#1C1917",
+        "$extensions": {
+          "edge.dark": "#000000"
+        },
+        "$description": "Overlay backdrop; dark in both themes"
+      },
+      "money": {
+        "$description": "Chart marks for money, rank 1 to 5",
+        "1": {
+          "$value": "#C45332",
+          "$extensions": {
+            "edge.dark": "#C45332"
+          }
+        },
+        "2": {
+          "$value": "#D2693D",
+          "$extensions": {
+            "edge.dark": "#D2693D"
+          }
+        },
+        "3": {
+          "$value": "#D77B4D",
+          "$extensions": {
+            "edge.dark": "#D77B4D"
+          }
+        },
+        "4": {
+          "$value": "#E5AF8B",
+          "$extensions": {
+            "edge.dark": "#E5AF8B"
+          }
+        },
+        "5": {
+          "$value": "#E6CFB8",
+          "$extensions": {
+            "edge.dark": "#E6CFB8"
+          }
+        }
+      },
+      "carbon": {
+        "$description": "Chart marks for carbon, rank 1 to 5; inverts in dark",
+        "1": {
+          "$value": "#292524",
+          "$extensions": {
+            "edge.dark": "#E7E5E4"
+          }
+        },
+        "2": {
+          "$value": "#44403C",
+          "$extensions": {
+            "edge.dark": "#D6D3D1"
+          }
+        },
+        "3": {
+          "$value": "#78716C",
+          "$extensions": {
+            "edge.dark": "#A8A29E"
+          }
+        },
+        "4": {
+          "$value": "#D6D3D1",
+          "$extensions": {
+            "edge.dark": "#78716C"
+          }
+        },
+        "5": {
+          "$value": "#E7E5E4",
+          "$extensions": {
+            "edge.dark": "#44403C"
+          }
+        }
+      },
+      "viz-neutral": {
+        "$description": "Chart marks for structure rather than a metric",
+        "1": {
+          "$value": "#292524",
+          "$extensions": {
+            "edge.dark": "#E7E5E4"
+          }
+        },
+        "2": {
+          "$value": "#44403C",
+          "$extensions": {
+            "edge.dark": "#D6D3D1"
+          }
+        },
+        "3": {
+          "$value": "#78716C",
+          "$extensions": {
+            "edge.dark": "#A8A29E"
+          }
+        },
+        "4": {
+          "$value": "#A8A29E",
+          "$extensions": {
+            "edge.dark": "#78716C"
+          }
+        },
+        "5": {
+          "$value": "#D6D3D1",
+          "$extensions": {
+            "edge.dark": "#57534E"
+          }
+        }
+      },
+      "viz-other": {
+        "$value": "#E7E5E4",
+        "$extensions": {
+          "edge.dark": "#44403C"
+        },
+        "$description": "Everything past the top ranks"
+      },
+      "danger": {
+        "$description": "Destructive buttons; the same in both themes",
+        "default": {
+          "$value": "#DC2626"
+        },
+        "hover": {
+          "$value": "#B91C1C"
+        },
+        "active": {
+          "$value": "#991B1B"
+        },
+        "ink": {
+          "$value": "#FFFFFF"
+        }
+      }
+    }
+  },
+  "classic": {
+    "$description": "Edge Classic, for persuading: decks, website, social. Never app UI.",
+    "color": {
+      "$type": "color",
+      "canvas": {
+        "$value": "#17100F",
+        "$description": "Default dark page"
+      },
+      "ink": {
+        "$value": "#FDFCFC",
+        "$description": "Main text on canvas"
+      },
+      "ink-soft": {
+        "$value": "#E7E5E4",
+        "$description": "Body text on canvas"
+      },
+      "ink-quiet": {
+        "$value": "#A8A29E",
+        "$description": "Captions and notes on canvas"
+      },
+      "line": {
+        "$value": "#35302D",
+        "$description": "Hairlines on canvas"
+      },
+      "ember": {
+        "$description": "The Groundshift brand orange. 500 is the brand colour.",
+        "50": {
+          "$value": "#FEF5F0"
+        },
+        "100": {
+          "$value": "#FDE4DA"
+        },
+        "200": {
+          "$value": "#FEC8B0"
+        },
+        "300": {
+          "$value": "#FDAA8A"
+        },
+        "400": {
+          "$value": "#FB8E61"
+        },
+        "500": {
+          "$value": "#FC6A2C"
+        },
+        "600": {
+          "$value": "#C9480F"
+        },
+        "700": {
+          "$value": "#8E330B"
+        },
+        "800": {
+          "$value": "#4E2A01"
+        },
+        "900": {
+          "$value": "#251400"
+        }
+      }
+    },
+    "gradient": {
+      "$type": "gradient",
+      "$description": "CSS backgrounds. Ember leads; the others support.",
+      "ember": {
+        "$description": "Signature. Covers, key claims, calls to action.",
+        "$value": "radial-gradient(90% 58% at 80% 114%, #FDAA8A 0%, #FC6A2C 30%, #8E330B 58%, rgba(37,20,0,0) 92%), #17100F"
+      },
+      "dusk": {
+        "$description": "Supporting. Focus on one item among several.",
+        "$value": "radial-gradient(70% 90% at 0% 40%, #D9826B 0%, rgba(190,115,94,0.75) 38%, rgba(23,16,15,0) 78%), radial-gradient(60% 55% at 42% 82%, #884572 0%, rgba(67,44,88,0.7) 50%, rgba(23,27,44,0) 90%), #17100F"
+      },
+      "aurora": {
+        "$description": "Supporting. The one light gradient, for product visuals.",
+        "$value": "radial-gradient(45% 80% at 4% 40%, #DC713C 0%, rgba(215,124,82,0.6) 45%, rgba(214,173,167,0) 100%), radial-gradient(35% 90% at 52% 60%, #6674D2 0%, rgba(144,146,216,0.7) 50%, rgba(197,174,200,0) 100%), radial-gradient(45% 60% at 100% 25%, #D9824F 0%, rgba(212,160,143,0) 100%), #D8BCC8"
+      },
+      "tide": {
+        "$description": "Supporting. Calm endings, trust and compliance.",
+        "$value": "linear-gradient(180deg, #17100F 0%, #17100F 34%, #14121A 48%, #121A27 60%, #0F263A 69%, #0C3751 77%, #094D6C 86%, #2F6A8A 94%, #7393AC 100%)"
+      },
+      "moss": {
+        "$description": "Supporting. Partners, growth and carbon stories.",
+        "$value": "radial-gradient(75% 95% at 100% 100%, #F0C7B0 0%, #D2693D 30%, rgba(142,51,11,0.7) 55%, rgba(23,16,15,0) 85%), linear-gradient(135deg, #17100F 0%, #20240F 55%, #2B2A12 100%)"
+      },
+      "headline": {
+        "$description": "Text fill for one name or number per page.",
+        "$value": "linear-gradient(100deg, #FEF5F0 0%, #FDAA8A 22%, #FC6A2C 48%, #FB8E61 70%, #FEF5F0 100%)"
+      }
+    }
+  },
+  "type": {
+    "$type": "fontFamily",
+    "display": {
+      "$value": [
+        "Host Grotesk",
+        "sans-serif"
+      ],
+      "$description": "Headlines, both modes"
+    },
+    "body": {
+      "$value": [
+        "Inter",
+        "sans-serif"
+      ],
+      "$description": "Reading text, both modes"
+    },
+    "mono": {
+      "$value": [
+        "IBM Plex Mono",
+        "ui-monospace",
+        "monospace"
+      ],
+      "$description": "Numbers and data in Edge Mono; small labels in Edge Classic"
+    },
+    "serif": {
+      "$value": [
+        "Instrument Serif",
+        "Trirong",
+        "serif"
+      ],
+      "$description": "Edge Classic only: item headings, prices and one statement. Trirong sets the Thai letters."
+    }
+  },
+  "shape": {
+    "radius": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "Every corner, both modes. Full circles and arcs: avatars in Mono; photos and diagrams in Classic."
+    },
+    "hairline": {
+      "$type": "dimension",
+      "$value": "1px"
+    }
+  },
+  "motion": {
+    "ground": {
+      "$type": "duration",
+      "$value": "150ms",
+      "$description": "Hover and press"
+    }
+  }
+}
