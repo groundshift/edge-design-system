@@ -2,7 +2,13 @@
 // from it, and refreshes the copies inside the Claude skill.
 //   node scripts/build-tokens.mjs          write
 //   node scripts/build-tokens.mjs --check  fail if anything is out of date
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+import {
+  readFileSync,
+  writeFileSync,
+  mkdirSync,
+  existsSync,
+  readdirSync,
+} from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -84,10 +90,17 @@ const files = {
   [`${skill}/edge.css`]: css,
   [`${skill}/edge-classic.css`]: read("styles/edge-classic.css"),
 };
+// The web-size gradient images, so the skill works on its own.
+for (const f of readdirSync(join(root, "public/gradients")))
+  if (f.endsWith(".webp"))
+    files[`skill/edge-design-system/assets/gradients/${f}`] = readFileSync(
+      join(root, "public/gradients", f),
+    );
 
 const check = process.argv.includes("--check");
 const stale = Object.entries(files).filter(
-  ([p, text]) => !existsSync(join(root, p)) || read(p) !== text,
+  ([p, text]) => !existsSync(join(root, p)) ||
+    !readFileSync(join(root, p)).equals(Buffer.from(text)),
 );
 if (check && stale.length) {
   console.error(

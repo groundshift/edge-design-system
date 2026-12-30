@@ -3,6 +3,7 @@ import { BaseBadge } from "@/components/BaseBadge";
 import { DeltaBadge } from "@/components/DeltaBadge";
 import Icon from "@/components/Icon";
 import { AI_PROMPT, INSTALL_COMMAND, REPO_URL } from "@/site/links";
+import { gradient } from "@/site/gradient";
 import { CopyBlock } from "@/site/CopyBlock";
 
 const CHOICES = [
@@ -65,8 +66,8 @@ const MonoPanel = () => (
 const ClassicPanel = () => (
   <Link
     to="/classic"
-    className="edge-classic edge-grain flex min-h-[400px] flex-col justify-between p-6 sm:p-8"
-    style={{ background: "var(--edge-gradient-ember)" }}
+    className="edge-classic flex min-h-[400px] flex-col justify-between p-6 sm:p-8"
+    style={{ background: gradient("ember") }}
   >
     <div>
       <h2 className="font-display text-3xl">Edge Classic</h2>

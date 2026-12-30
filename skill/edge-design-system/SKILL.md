@@ -16,8 +16,9 @@ If the request fits neither, ask who will see it. Someone doing a task gets Mono
 
 1. Read `references/DESIGN.md`: the shared section, then the section for your mode.
 2. Take exact values from `references/edge.tokens.json`. For a web page, inline `references/edge.css`, plus `references/edge-classic.css` for Classic.
-3. Load the fonts with the link in `DESIGN.md`. Without it the browser silently shows its own fonts.
-4. Build it, look at the result, and go through the checks below.
+3. For a Classic gradient, use the image in `assets/gradients`, never a hand-written CSS gradient. Where a page cannot load files, embed the image as a data URI.
+4. Load the fonts with the link in `DESIGN.md`. Without it the browser silently shows its own fonts.
+5. Build it, look at the result, and go through the checks below.
 
 ## Checks
 

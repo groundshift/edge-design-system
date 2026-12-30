@@ -157,11 +157,11 @@
   --edge-ember-700: #8E330B;
   --edge-ember-800: #4E2A01;
   --edge-ember-900: #251400;
-  --edge-gradient-ember: radial-gradient(90% 58% at 80% 114%, #FDAA8A 0%, #FC6A2C 30%, #8E330B 58%, rgba(37,20,0,0) 92%), #17100F;
-  --edge-gradient-dusk: radial-gradient(70% 90% at 0% 40%, #D9826B 0%, rgba(190,115,94,0.75) 38%, rgba(23,16,15,0) 78%), radial-gradient(60% 55% at 42% 82%, #884572 0%, rgba(67,44,88,0.7) 50%, rgba(23,27,44,0) 90%), #17100F;
-  --edge-gradient-aurora: radial-gradient(45% 80% at 4% 40%, #DC713C 0%, rgba(215,124,82,0.6) 45%, rgba(214,173,167,0) 100%), radial-gradient(35% 90% at 52% 60%, #6674D2 0%, rgba(144,146,216,0.7) 50%, rgba(197,174,200,0) 100%), radial-gradient(45% 60% at 100% 25%, #D9824F 0%, rgba(212,160,143,0) 100%), #D8BCC8;
-  --edge-gradient-tide: linear-gradient(180deg, #17100F 0%, #17100F 34%, #14121A 48%, #121A27 60%, #0F263A 69%, #0C3751 77%, #094D6C 86%, #2F6A8A 94%, #7393AC 100%);
-  --edge-gradient-moss: radial-gradient(75% 95% at 100% 100%, #F0C7B0 0%, #D2693D 30%, rgba(142,51,11,0.7) 55%, rgba(23,16,15,0) 85%), linear-gradient(135deg, #17100F 0%, #20240F 55%, #2B2A12 100%);
+  --edge-gradient-ember: url('https://groundshift.github.io/edge-design-system/gradients/ember.webp') center / cover no-repeat #17100F;
+  --edge-gradient-dusk: url('https://groundshift.github.io/edge-design-system/gradients/dusk.webp') center / cover no-repeat #17100F;
+  --edge-gradient-aurora: url('https://groundshift.github.io/edge-design-system/gradients/aurora.webp') center / cover no-repeat #C9A9B0;
+  --edge-gradient-tide: url('https://groundshift.github.io/edge-design-system/gradients/tide.webp') center / cover no-repeat #17100F;
+  --edge-gradient-moss: url('https://groundshift.github.io/edge-design-system/gradients/moss.webp') center / cover no-repeat #17100F;
   --edge-gradient-headline: linear-gradient(100deg, #FEF5F0 0%, #FDAA8A 22%, #FC6A2C 48%, #FB8E61 70%, #FEF5F0 100%);
   --edge-font-display: "Host Grotesk", sans-serif;
   --edge-font-body: Inter, sans-serif;

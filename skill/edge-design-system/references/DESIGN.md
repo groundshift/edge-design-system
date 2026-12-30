@@ -110,7 +110,15 @@ Warmer and slower than Mono, with one idea at a time. Dark by default.
 
 - One gradient per slide or screen, and mostly ember.
 - Keep the dark part behind the text. Let the colour sit in a corner or along an edge.
-- Add film grain (`.edge-grain`), so large areas never show bands.
+- Use the images, not a CSS or slide-tool gradient. A plain gradient looks flat beside them, because these change colour as they fade and have uneven light and film grain.
+- You can crop, mirror or scale them, for example to move the glow away from the text. Do not recolour them, stretch them or blur the grain away.
+
+| For | File |
+| --- | --- |
+| Slides, social and print | `public/gradients/<name>.jpg`, 2560 × 1440 |
+| Web | `public/gradients/<name>.webp`, 1920 × 1080, or `var(--edge-gradient-<name>)` from `tokens/edge.css` |
+
+The files are also at `https://groundshift.github.io/edge-design-system/gradients/<name>.webp` (or `.jpg`). If a page cannot load files from other sites, put the image inside it as a data URI. `headline` is the exception: it is a CSS gradient, for text.
 
 ### Type
 

@@ -4,6 +4,7 @@ import MARK from "../../../assets/logos/groundshift-mark-light.svg?url";
 import LOGO from "../../../assets/logos/groundshift-logo-light.svg?url";
 import { CopyButton } from "@/components/CopyButton";
 import { Group, Section } from "@/pages/mono/components/Section";
+import { gradient as gradientImage, slideImage } from "@/site/gradient";
 import { tw } from "@/utils/tw";
 
 const NAV = [
@@ -94,22 +95,40 @@ const TYPE: { role: string; spec: string; sample: ReactNode; style: string }[] =
 const Canvas = ({
   children,
   gradient,
+  position,
   className,
   style,
 }: {
   children?: ReactNode;
   gradient?: string;
+  position?: string;
   className?: string;
   style?: CSSProperties;
 }) => (
   <div
-    className={tw("edge-classic", gradient && "edge-grain", className)}
+    className={tw("edge-classic", className)}
     style={{
-      ...(gradient && { background: `var(--edge-gradient-${gradient})` }),
+      ...(gradient && { background: gradientImage(gradient, position) }),
       ...style,
     }}
   >
     {children}
+  </div>
+);
+
+const GradientActions = ({ name }: { name: (typeof GRADIENTS)[number] }) => (
+  <div className="flex shrink-0 items-center gap-3">
+    <a
+      href={slideImage(name)}
+      download={`edge-${name}.jpg`}
+      className="text-neutral-600 underline underline-offset-2 hover:text-neutral-900"
+    >
+      Slide image
+    </a>
+    <CopyButton
+      value={tokens.classic.gradient[name].$value}
+      label="Copy CSS"
+    />
   </div>
 );
 
@@ -133,6 +152,9 @@ const soft = { color: "var(--edge-ink-soft)" };
 const SlideExample = () => (
   <Canvas
     gradient="ember"
+    position="left top"
+    // Enlarged, so the glow starts below the text.
+    style={{ backgroundSize: "135%" }}
     className="flex aspect-video flex-col gap-5 p-5 sm:gap-12 sm:p-10"
   >
     <Rail>01 Pain points</Rail>
@@ -180,6 +202,7 @@ const WebExample = () => (
 const SocialExample = () => (
   <Canvas
     gradient="dusk"
+    position="right"
     className="flex aspect-square flex-col justify-between p-6 sm:p-8"
   >
     <img src={LOGO} alt="Groundshift" className="h-4 w-auto self-start" />
@@ -205,9 +228,9 @@ const ArcExample = () => (
       style={{ borderColor: "#57534E" }}
     />
     <div
-      className="edge-classic edge-grain absolute bottom-[10%] left-[8%] flex aspect-square w-[58%] flex-col justify-center border border-current p-6"
+      className="edge-classic absolute bottom-[10%] left-[8%] flex aspect-square w-[58%] flex-col justify-center border border-current p-6"
       data-round
-      style={{ background: "var(--edge-gradient-ember)", position: "absolute" }}
+      style={{ background: gradientImage("ember"), position: "absolute" }}
     >
       <p className="edge-serif text-xl">First market</p>
       <p className="font-display text-3xl font-semibold">Foundries</p>
@@ -345,10 +368,7 @@ export const ClassicPage = () => (
               <span className="font-semibold">Ember.</span>{" "}
               {tokens.classic.gradient.ember.$description}
             </p>
-            <CopyButton
-              value={tokens.classic.gradient.ember.$value}
-              label="Copy CSS"
-            />
+            <GradientActions name="ember" />
           </div>
           <Canvas className="px-6 py-12 sm:px-10">
             <p className="edge-headline-fill w-fit font-display text-6xl font-semibold leading-tight sm:text-8xl">
@@ -374,10 +394,7 @@ export const ClassicPage = () => (
                     <span className="font-semibold capitalize">{name}.</span>{" "}
                     {tokens.classic.gradient[name].$description}
                   </p>
-                  <CopyButton
-                    value={tokens.classic.gradient[name].$value}
-                    label="Copy CSS"
-                  />
+                  <GradientActions name={name} />
                 </div>
               </div>
             ))}
@@ -388,7 +405,10 @@ export const ClassicPage = () => (
               Keep the dark part behind the text, and let the colour sit in a
               corner or along an edge.
             </li>
-            <li>Add the film grain, so large areas never show bands.</li>
+            <li>
+              Use the images. A plain CSS or slide-tool gradient looks flat
+              beside them.
+            </li>
           </ul>
         </Section>
 

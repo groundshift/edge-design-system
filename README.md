@@ -8,7 +8,7 @@ Browse it: https://groundshift.github.io/edge-design-system/
 
 - **See it:** open the page above. Every colour, gradient and component is there.
 - **Read the rules:** [DESIGN.md](DESIGN.md).
-- **Take what you need:** logos in [`assets/logos`](assets/logos), values in [`tokens`](tokens), sample pages in [`examples`](examples).
+- **Take what you need:** logos in [`assets/logos`](assets/logos), gradient images in [`public/gradients`](public/gradients), values in [`tokens`](tokens), sample pages in [`examples`](examples).
 
 ## For AI
 
@@ -44,7 +44,8 @@ In the Claude app: zip the `skill/edge-design-system` folder and add it to [your
 | `tokens/edge.css` | CSS variables for any project |
 | `tokens/tailwind-v4.css` | Tailwind v4 theme |
 | `tailwind.config.js` | Tailwind v3 config, the same as the app's |
-| `styles/edge-classic.css` | Grain, headline fill and serif helpers for Classic |
+| `styles/edge-classic.css` | Dark surface, headline fill and serif helpers for Classic |
+| `public/gradients` | Classic gradient images: `.webp` for web, `.jpg` for slides |
 
 ## Change something
 
@@ -52,6 +53,8 @@ In the Claude app: zip the `skill/edge-design-system` folder and add it to [your
 2. Run `npm run tokens`. It rebuilds the CSS and the copies inside the skill.
 3. Run `npm run dev` and look at the page.
 4. Commit. The page redeploys when `main` changes.
+
+To change a gradient, edit and run `scripts/gradients.py`, then look at the images before you commit them.
 
 Changes start here, then go to the app, the website and the decks. The components in `src/components` were copied from the Groundshift app on 30 December 2026, and the app keeps its own copy.
 
