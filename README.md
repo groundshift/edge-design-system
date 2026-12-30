@@ -66,4 +66,4 @@ To turn on the page: in the GitHub repo, open Settings, then Pages, and set the 
 
 ## Rights
 
-© Groundshift. All rights reserved. The Groundshift name and logos may not be used without permission. Fonts and libraries keep their own licences.
+© 2026 Groundshift Technologies. All rights reserved. The Groundshift name and logos may not be used without permission. Fonts and libraries keep their own licences.
