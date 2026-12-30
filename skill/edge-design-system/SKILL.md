@@ -35,7 +35,7 @@ If the request fits neither, ask who will see it. Someone doing a task gets Mono
 **Edge Classic**
 - The main headline is Host Grotesk. Instrument Serif is only for item headings, prices and one statement.
 - Instrument Serif is never bold and never smaller than 18pt on a slide.
-- Thai serif text is Trirong, never slanted, with a line height of 1.5.
+- A heading with any Thai is IBM Plex Sans Thai 500 for the whole line, never slanted or mixed with Instrument Serif, with a line height of 1.4.
 - One gradient, with the text on its dark part. Text on solid ember is dark.
 - A heading is at least twice the size of the text under it.
 

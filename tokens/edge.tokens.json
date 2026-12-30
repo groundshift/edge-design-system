@@ -531,10 +531,10 @@
     "serif": {
       "$value": [
         "Instrument Serif",
-        "Trirong",
+        "IBM Plex Sans Thai",
         "serif"
       ],
-      "$description": "Edge Classic only: item headings, prices and one statement. Trirong sets the Thai letters."
+      "$description": "Edge Classic only: item headings, prices and one statement. A heading with any Thai is set whole in IBM Plex Sans Thai, weight 500."
     }
   },
   "shape": {

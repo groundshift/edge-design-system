@@ -166,5 +166,5 @@
   --edge-font-display: "Host Grotesk", sans-serif;
   --edge-font-body: Inter, sans-serif;
   --edge-font-mono: "IBM Plex Mono", ui-monospace, monospace;
-  --edge-font-serif: "Instrument Serif", Trirong, serif;
+  --edge-font-serif: "Instrument Serif", "IBM Plex Sans Thai", serif;
 }

@@ -265,7 +265,7 @@ export const ClassicPage = () => (
   <div className="bg-neutral-50">
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Trirong:wght@400&family=IBM+Plex+Sans+Thai:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500&display=swap"
     />
     <div className="mx-auto flex max-w-[1440px] gap-8 px-4 py-10 sm:px-6">
       <aside className="sticky top-10 hidden h-fit w-52 shrink-0 lg:block">
@@ -467,8 +467,8 @@ export const ClassicPage = () => (
 
         <Section id="thai" title="Thai">
           <p className="max-w-2xl text-[15px] leading-6 text-neutral-700">
-            Instrument Serif has no Thai letters, so Trirong sets them. English
-            words inside a Thai heading stay in Instrument Serif.
+            Instrument Serif has no Thai letters, so Thai is always IBM Plex
+            Sans Thai, as in the app.
           </p>
           <Canvas className="space-y-8 p-6 sm:p-10">
             <p
@@ -479,7 +479,7 @@ export const ClassicPage = () => (
               ทุกเดือน โรงงานเสียเงินไปโดยไม่รู้ตัว
             </p>
             <p lang="th" className="edge-serif text-[32px] sm:text-[44px]">
-              หยุดเงินรั่วไหลด้วย <em lang="en">Industrial AI</em>
+              หยุดเงินรั่วไหลด้วย Industrial AI
             </p>
             <p
               lang="th"
@@ -494,16 +494,17 @@ export const ClassicPage = () => (
           </Canvas>
           <ul className="list-disc space-y-1 pl-5 text-sm text-neutral-600">
             <li>
-              Trirong does the same three jobs as Instrument Serif, at the same
-              sizes, in one weight.
+              If a heading contains any Thai, set the whole line in IBM Plex
+              Sans Thai, English words included.
             </li>
-            <li>Give Thai headings a line height of 1.5.</li>
+            <li>Give Thai headings a line height of 1.4.</li>
             <li>
-              Do not italicise Thai. Italicise only an English word inside it.
+              Do not italicise a Thai heading. Let size and weight carry the
+              point.
             </li>
             <li>
-              Main headlines and body text are IBM Plex Sans Thai, as in the
-              app.
+              Item headings and statements are weight 500. Main headlines and
+              body text are 400.
             </li>
           </ul>
         </Section>

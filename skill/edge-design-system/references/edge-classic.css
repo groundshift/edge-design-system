@@ -25,10 +25,13 @@
   line-height: 1.1;
 }
 
-/* Thai: taller lines for vowels and tone marks, and no slanted letters. */
+/* Thai: Instrument Serif has no Thai letters, so the whole heading changes
+   font. Taller lines for vowels and tone marks, and no slanted letters. */
 .edge-serif:lang(th) {
-  line-height: 1.5;
+  font-family: "IBM Plex Sans Thai", sans-serif;
+  font-weight: 500;
+  line-height: 1.4;
 }
-.edge-serif:lang(th) em:not(:lang(en)) {
+.edge-serif:lang(th) em {
   font-style: normal;
 }

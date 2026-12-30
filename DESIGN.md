@@ -32,7 +32,7 @@ A Classic moment is one gradient panel or one serif statement on an otherwise Mo
 Load the fonts, or the browser silently falls back to its own:
 
 ```html
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Trirong:wght@400&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap">
 ```
 
 ---
@@ -155,11 +155,12 @@ How to set it:
 
 ### Thai
 
-- Instrument Serif has no Thai letters, so **Trirong** sets them. List both fonts, Instrument Serif first, and English words inside a Thai heading stay in Instrument Serif.
-- Trirong does the same three jobs, at the same sizes, in weight 400 only.
-- Give Thai headings a line height of 1.5, so vowels and tone marks never touch the line above.
-- Do not italicise Thai. Italicise only an English word inside the heading.
-- Main headlines and body text are IBM Plex Sans Thai, as in the app.
+- Instrument Serif has no Thai letters, so Thai is always **IBM Plex Sans Thai**, as in the app. Google Slides has it too.
+- If a heading contains any Thai, set the whole line in IBM Plex Sans Thai, English words included. Instrument Serif beside Thai letters looks mismatched.
+- Item headings and statements are weight 500. Main headlines and body text are 400.
+- Instrument Serif stays for headings with no Thai, and for prices that stand alone.
+- Give Thai headings a line height of 1.4, so vowels and tone marks never touch the line above.
+- Never italicise a Thai heading. Let size and weight carry the point.
 
 ### Shape and pictures
 
